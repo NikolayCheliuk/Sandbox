@@ -12,6 +12,7 @@ add_subdirectory(03_Algorithms)
 add_subdirectory(04_Logical)
 
 add_subdirectory(05_ThreadPool)
+add_subdirectory(06_LogSystem)
 add_subdirectory(07_STD_IO)
 
 add_subdirectory(10_Amazon)
